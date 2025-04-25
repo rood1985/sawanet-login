@@ -1,0 +1,1 @@
+<?php session_start(); if ($_SESSION['role'] !== 'pos') die('Unauthorized'); ?><h2>ملخص الديون</h2>

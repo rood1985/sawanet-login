@@ -1,0 +1,1 @@
+<?php // POS page ?>

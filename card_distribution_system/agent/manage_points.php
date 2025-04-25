@@ -1,0 +1,1 @@
+<?php session_start(); if ($_SESSION['role'] !== 'agent') die('Unauthorized'); ?><h2>نقاط البيع التابعة</h2>

@@ -1,1 +1,0 @@
-<?php session_start(); if ($_SESSION['role'] !== 'agent') die('Unauthorized'); ?><h2>إدارة المبيعات</h2>

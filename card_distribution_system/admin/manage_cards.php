@@ -1,1 +1,0 @@
-<?php session_start(); if ($_SESSION['role'] !== 'admin') die('Unauthorized'); ?><h2>إدارة فئات الكروت</h2>
